@@ -1,0 +1,118 @@
+*::selection {
+  background: #A3DC9A;
+  color: #152b23;  
+}
+
+*::-moz-selection {
+  background: #A3DC9A;
+  color: #152b23;
+}
+
+.winky-rough {
+  font-family: "Winky Rough", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Bootstrap extensions */
+.hover-bg-custom:hover {
+  background-color: #9ab4b5e3 !important;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.hover-translate:hover {
+  transform: translateY(-4px);
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+.hover-rounded:hover {
+  border-radius: 1rem !important;
+}
+
+.transition-all {
+  transition: all 0.15s ease-in-out;
+}
+
+.shadow-custom:hover {
+  box-shadow: 5px 5px 0px 0px #3b6264;
+}
+
+.text-indent {
+  text-indent: 2.5rem;
+}
+
+/* Custom color classes */
+.bg-custom-light { 
+  background-color: #EAEFEF !important; 
+}
+
+.bg-custom-primary { 
+  background-color: #00ADB5 !important; 
+}
+
+.bg-custom-dark { 
+  background-color: #0f7d83 !important; 
+}
+
+.bg-custom-footer { 
+  background-color: #263238 !important; 
+}
+
+.text-custom-primary { 
+  color: #00ADB5 !important; 
+}
+
+.text-custom-dark { 
+  color: #0f7d83 !important; 
+}
+
+/* Custom height classes */
+.hero-height { 
+  height: 80vh; 
+}
+
+.hero-height-50 { 
+  height: 50vh; 
+}
+
+.navbar-height { 
+  height: 72px; 
+}
+
+/* Custom filter classes */
+.brightness-50 { 
+  filter: brightness(0.5); 
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .hero-height {
+    height: 60vh;
+  }
+  
+  .display-4 {
+    font-size: 1.5rem;
+  }
+  
+  .fs-2 {
+    font-size: 1.25rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-height {
+    height: 50vh;
+  }
+  
+  .display-4 {
+    font-size: 1.25rem;
+  }
+}
